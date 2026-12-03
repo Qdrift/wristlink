@@ -1,0 +1,11 @@
+{
+  "name": "WristLink",
+  "short_name": "WristLink",
+  "description": "Jouw slimme smartwatch-platform",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#ff7900",
+  "icons": []
+}
